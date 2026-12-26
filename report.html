@@ -111,6 +111,7 @@
 
   <!-- Report Form Entry -->
   <main class="max-w-4xl mx-auto px-4 py-12">
+    <!-- DISABLED 2026-12-26: email-link report entry. Remove this comment wrapper to re-enable.
     <div class="bg-psn-surface border border-psn-border rounded-lg p-6 md:p-8">
 
       <p class="text-gray-400 text-sm leading-relaxed mb-6"
@@ -159,15 +160,20 @@
       </form>
 
     </div>
+    END DISABLED -->
 
     <!-- Easy Contact: Encrypted Email -->
-    <div class="mt-6 bg-psn-surface border border-psn-border rounded-lg p-6 md:p-8">
+    <div class="bg-psn-surface border border-psn-border rounded-lg p-6 md:p-8">
       <h2 class="text-sm font-mono font-bold text-white mb-2" data-i18n="report.easy_contact_title">
         Prefer to email us directly?
       </h2>
       <p class="text-gray-400 text-xs leading-relaxed mb-4" data-i18n="report.easy_contact_desc">
-        If you'd rather skip the form, you can email your report or tip directly.
+        Email your report or tip to us directly.
         Click below to reveal our anonymous contact address.
+      </p>
+      <p class="text-gray-400 text-xs leading-relaxed mb-4" data-i18n="report.entry_disabled_note">
+        The incident details entry form on this site has been disabled. If you have a problem,
+        or want to confirm that none of your data is retained, please email us.
       </p>
       <button id="reveal-email-btn" type="button"
               class="inline-flex items-center gap-2 px-4 py-2.5 bg-psn-dark border border-psn-border
@@ -192,7 +198,7 @@
   <script type="module">
     import { initNav } from './js/nav.js?v=20260218';
     import { initI18n } from './js/i18n.js?v=20260218';
-    import { initReport } from './js/report.js?v=20260218';
+    import { initReport } from './js/report.js?v=20261226';
     initNav();
     initI18n();
     initReport();

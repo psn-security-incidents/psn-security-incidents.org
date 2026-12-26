@@ -54,7 +54,8 @@
     "send_link": "Envoyer le lien",
     "contactable": "Autoriser l'opérateur du site à me contacter à cette adresse e-mail s'il a des questions sur mon signalement. Votre e-mail n'est jamais publié.",
     "easy_contact_title": "Vous préférez nous écrire directement ?",
-    "easy_contact_desc": "Si vous préférez ne pas utiliser le formulaire, vous pouvez envoyer votre signalement ou indice directement par e-mail. Cliquez ci-dessous pour révéler notre adresse de contact anonyme.",
+    "easy_contact_desc": "Envoyez-nous votre signalement ou indice directement par e-mail. Cliquez ci-dessous pour révéler notre adresse de contact anonyme.",
+    "entry_disabled_note": "Le formulaire de saisie des détails d'incident sur ce site a été désactivé. Si vous rencontrez un problème ou souhaitez confirmer qu'aucune de vos données n'est conservée, veuillez nous écrire par e-mail.",
     "click_to_reveal": "Cliquez pour révéler l'adresse e-mail"
   },
   "how_hacks": {

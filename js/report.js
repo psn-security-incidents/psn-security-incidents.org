@@ -8,7 +8,7 @@ const INTRO_INCIDENT =
   'Submit an anonymous report of your PSN account theft. Especially if the account was protected by two-factor either SMS or passkey. You do not need to reveal your PSN Id, email, or anything else private. Stories are reviewed and if the details add up, they will be published in the Incidents page, suitably anonymized.';
 
 const INTRO_TIP =
-  'Anonymously report intelligence on the identity, accounts or related information on PSN hackers. Your email is used only to send you a secure link and is never published or shared.';
+  'Anonymously report intelligence on the identity, accounts or related information on PSN hackers. Your email address is never published or shared.';
 
 function initToggle() {
   const btnIncident = document.getElementById('toggle-incident');
